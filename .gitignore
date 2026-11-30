@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Personal data: solve videos, labels, caches, eval reports
+data/
+*.mp4
+*.mov
+*.npz
+*.npy
+
+# Trained weights (large; retrain locally)
+models/
+*.pt
+runs/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
